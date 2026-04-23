@@ -1,0 +1,14 @@
+[package]
+name = "compressor"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "compressor"
+path = "src/main.rs"
+
+[dependencies]
+clap      = { version = "4", features = ["derive"] }
+flate2    = "1.0"
+ratatui   = "0.29"
+crossterm = "0.28"
