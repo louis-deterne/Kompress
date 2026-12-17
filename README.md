@@ -1,4 +1,4 @@
-# 🗜️ Kompress — CLI de compression en Rust
+#  Kompress — CLI de compression en Rust
 
 ![Rust](https://img.shields.io/badge/Rust-1.95%2B-orange?style=flat-square&logo=rust)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square)
